@@ -88,4 +88,4 @@ Due to Power BI license limitations, live dashboard sharing was not enabled. Das
 
 ## 📊 Dashboard Screenshot
 
-![Power BI Dashboard](dashboard/dashboard_screenshots.png)
+![Power BI Dashboard](dashboard/dashboard_screenshot.PNG)

@@ -2,16 +2,20 @@
 import pandas as pd
 import mysql.connector
 
-customers = pd.read_csv(r'C:\Users\Admin\Documents\data-analyst-assessment\data\customers.csv')
-events = pd.read_csv(r'C:\Users\Admin\Documents\data-analyst-assessment\data\events.csv')
-subscriptions = pd.read_csv(r'C:\Users\Admin\Documents\data-analyst-assessment\data\subscriptions.csv')
+customers = pd.read_csv(r'../data/customers.csv')
+events = pd.read_csv(r'../data/events.csv')
+subscriptions = pd.read_csv(r'../data/subscriptions.csv')
 
 # Replace NaN with None
 customers = customers.where(pd.notnull(customers), None)
 events = events.where(pd.notnull(events), None)
 subscriptions = subscriptions.where(pd.notnull(subscriptions), None)
 
-
+customers['signup_date'] = pd.to_datetime(
+    customers['signup_date'],
+    format='%d-%m-%Y',
+    errors='coerce'
+)
 
 # Connect to MySQL
 conn = mysql.connector.connect(
