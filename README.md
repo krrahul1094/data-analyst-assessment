@@ -85,3 +85,7 @@ Conversion rates were calculated between each stage to identify drop-off points.
 The dashboard focuses on clarity and insight rather than visual complexity.
 
 Due to Power BI license limitations, live dashboard sharing was not enabled. Dashboard screenshot has been provided instead.
+
+## 📊 Dashboard Screenshot
+
+![Power BI Dashboard](dashboard/dashboard_screenshots.png)
